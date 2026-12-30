@@ -38,11 +38,80 @@ def ar1_residuals(s: pd.Series):
     return resid, float(slope)
 
 
+
+def ensure_prerequisite_flaw_csvs(out_dir: Path, flaw_dir: Path) -> None:
+    hist_path = out_dir / "india_wjp_2026_historical_long.csv"
+    recon_path = out_dir / "wjp_2026_subfactor_reconciliation.csv"
+    tri_path = out_dir / "wjp_wgi_vdem_triangulation_2014_2025.csv"
+    metrics_path = out_dir / "wjp_wgi_vdem_metrics_2014_2025.csv"
+
+    did_path = flaw_dir / "step1_did_attribution.csv"
+    if not did_path.exists() and hist_path.exists():
+        hist = pd.read_csv(hist_path)
+        did = hist.copy()
+        did["did_check_india_minus_peer"] = did["india_delta_prev"] - did["peer_median_delta_prev"]
+        did["did_abs_err"] = (did["did_vs_median_prev"] - did["did_check_india_minus_peer"]).abs()
+        did["peer_share_of_did_mag"] = (
+            did["peer_median_delta_prev"].abs()
+            / (did["india_delta_prev"].abs() + did["peer_median_delta_prev"].abs()).replace(0, np.nan)
+        )
+        did[[
+            "year", "metric", "india_delta_prev", "peer_median_delta_prev",
+            "did_vs_median_prev", "peer_share_of_did_mag", "did_abs_err",
+        ]].to_csv(did_path, index=False)
+
+    swaps_path = flaw_dir / "step2_subfactor_swaps_and_mismatches.csv"
+    if not swaps_path.exists() and recon_path.exists():
+        recon = pd.read_csv(recon_path)
+        swaps = recon[(recon["diff_sheet_minus_hist"].abs() > 1e-9) | (recon["label_mismatch"] == True)].copy()
+        swaps.to_csv(swaps_path, index=False)
+
+    rob_path = flaw_dir / "step3_triangulation_robustness.csv"
+    if not rob_path.exists() and tri_path.exists() and metrics_path.exists():
+        tri_df = pd.read_csv(tri_path)
+        met_df = pd.read_csv(metrics_path)
+        rows = []
+        for _, r in met_df.iterrows():
+            ca = resolve_col(tri_df, str(r["col_a"]))
+            cb = resolve_col(tri_df, str(r["col_b"]))
+            if not ca or not cb:
+                continue
+            sub = tri_df[["year", ca, cb]].dropna().sort_values("year")
+            x = sub[ca].to_numpy(dtype=float)
+            y = sub[cb].to_numpy(dtype=float)
+            rho_lvl, p_lvl = stats.spearmanr(x, y)
+            dx, dy = np.diff(x), np.diff(y)
+            rho_d1, p_d1 = stats.spearmanr(dx, dy) if len(dx) >= 3 else (np.nan, np.nan)
+            loo = [
+                stats.spearmanr(np.delete(x, i), np.delete(y, i)).statistic
+                for i in range(len(x))
+            ]
+            circular_risk = ("VA" in (str(r["col_b"]), str(r["col_a"]))) or (
+                {"RL", "v2x_rule"}.issubset({str(r["col_a"]), str(r["col_b"])})
+            )
+            rows.append({
+                "pair": r["pair"],
+                "col_a_resolved": ca,
+                "col_b_resolved": cb,
+                "n": len(sub),
+                "rho_level": rho_lvl,
+                "p_level": p_lvl,
+                "rho_first_diff": rho_d1,
+                "p_first_diff": p_d1,
+                "loo_min": float(np.min(loo)),
+                "loo_max": float(np.max(loo)),
+                "circularity_or_overlap_flag": circular_risk,
+            })
+        pd.DataFrame(rows).to_csv(rob_path, index=False)
+
+
 def main():
     root = Path(".")
     out_dir = root / "outputs"
     flaw_dir = out_dir / "flaw_checks"
     flaw_dir.mkdir(parents=True, exist_ok=True)
+
+    ensure_prerequisite_flaw_csvs(out_dir, flaw_dir)
 
     # 1. DiD sign & peer-shock flags
     did = pd.read_csv(flaw_dir / "step1_did_attribution.csv")

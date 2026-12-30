@@ -132,7 +132,7 @@ def plot_triangulation(
     ax.set_ylim(0.32, 0.70)
     ax.grid(True, linestyle="--", alpha=0.4)
     ax.legend(loc="upper right", fontsize=8.5, frameon=True)
-    ax.set_title("A. WJP Rule of Law Index — India Factors 1, 2, 4, 7, 8 (2014–2025)", fontsize=11, fontweight="bold", loc="left")
+    ax.set_title("A. WJP Rule of Law Index — India Factors 1, 2, 4, 7, 8 (2013–2025 axis; 2014–2025 WJP)", fontsize=11, fontweight="bold", loc="left")
 
     # Panel B: WGI (RL, CC, VA)
     ax = axes[1]

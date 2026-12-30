@@ -5,7 +5,7 @@ Reproducible audit of India's rule-of-law grading in the World Justice Project (
 ## Key Findings
 
 * **Internal WJP consistency:** Overall scores match across `Historical Data` and all 13 annual `Scores` sheets (`max |diff| = 0.0` from `2012-2013` through `2026`).
-* **2012–2013 sub-factor remapping:** All 11 non-zero sub-factor differences (`max |diff| = 0.36`) between `Scores` and `Historical Data` occur in `2012-2013` due to WJP factor/sub-factor renumbering and swaps (not score revisions); `2015–2026` shows zero numeric discrepancies.
+* **2012–2013 sub-factor remapping:** All 11 non-zero numeric sub-factor differences (`max |diff| = 0.36`) between `Scores` and `Historical Data` occur in `2012-2013` due to WJP factor/sub-factor renumbering and swaps (alongside 26 total label-mismatch records across `2012-2013` and `2014`, including zero-delta label variants); `2015–2026` shows zero numeric discrepancies.
 * **Cohort positioning (2026):** India's overall score (`0.4828`) trails the global median (`0.5199`) and G20 ex-India median (`0.6057`), while remaining above the lower-middle-income ex-India median (`0.4155`).
 * **2014–2025 split screen:** WJP Civil Justice (`+0.0326`) and Absence of Corruption (`+0.0138`) edge up, whereas Fundamental Rights (`-0.0900`), Constraints on Government Powers (`-0.0622`), and Criminal Justice (`-0.0587`) decline—closely tracking V-Dem `v2x_rule` (`-0.2030`) on constraints/criminal justice while diverging from WGI `RL` (`+0.0492`).
 * **WGI vintage sensitivity:** Comparing 2023 India estimates across vintages (`WGI_2026 - WGI_2024`) highlights material revisions on `RL` (`-0.2550`) and `VA` (`-0.1892`), alongside a smaller shift on `CC` (`+0.0306`).
