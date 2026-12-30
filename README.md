@@ -1,0 +1,34 @@
+# WJP Rule of Law Index (2026) — India Historical & Cross-Index Audit
+
+Reproducible audit of India's rule-of-law grading in the World Justice Project (WJP) 2026 historical release, reconciled against annual WJP `Scores` sheets and triangulated with World Bank WGI and V-Dem v16 over the 2014–2025 overlap window.
+
+## Key Findings
+
+* **Internal WJP consistency:** Overall scores match across `Historical Data` and all 13 annual `Scores` sheets (`max |diff| = 0.0` from `2012-2013` through `2026`).
+* **2012–2013 sub-factor remapping:** All 11 non-zero sub-factor differences (`max |diff| = 0.36`) between `Scores` and `Historical Data` occur in `2012-2013` due to WJP factor/sub-factor renumbering and swaps (not score revisions); `2015–2026` shows zero numeric discrepancies.
+* **Cohort positioning (2026):** India's overall score (`0.4828`) trails the global median (`0.5199`) and G20 ex-India median (`0.6057`), while remaining above the lower-middle-income ex-India median (`0.4155`).
+* **2014–2025 split screen:** WJP Civil Justice (`+0.0326`) and Absence of Corruption (`+0.0138`) edge up, whereas Fundamental Rights (`-0.0900`), Constraints on Government Powers (`-0.0622`), and Criminal Justice (`-0.0587`) decline—closely tracking V-Dem `v2x_rule` (`-0.2030`) on constraints/criminal justice while diverging from WGI `RL` (`+0.0492`).
+* **WGI vintage sensitivity:** Comparing 2023 India estimates across vintages (`WGI_2026 - WGI_2024`) highlights material revisions on `RL` (`-0.2550`) and `VA` (`-0.1892`), alongside a smaller shift on `CC` (`+0.0306`).
+
+## Repository Layout
+
+* `archive/wjp-2026/` — Immutable WJP 2026 historical workbook and PDFs (`CHECKSUMS.sha256`).
+* `scripts/wjp_historical_audit.py` — Longitudinal extraction, missingness, and peer percentiles.
+* `scripts/wjp_next_checks.py` — Footnote filtering, 44-sub-factor reconciliation, and G20/income-group slices.
+* `scripts/wjp_cross_index_triangulation.py` — Multi-index alignment and 3-panel triangulation plot.
+* `outputs/` — CSV/JSON audit tables, 2023 WGI vintage-revision table, and `SHA256SUMS.txt`.
+* `figures/` — Exported triangulation charts.
+
+## Replication & Integrity
+
+```zsh
+cd <repo-root>
+python3 scripts/wjp_historical_audit.py
+python3 scripts/wjp_next_checks.py
+python3 scripts/wjp_cross_index_triangulation.py \
+  --wjp-csv outputs/india_wjp_2026_historical_long.csv \
+  --wgi-csv outputs/india_wgi_rl_cc_va_latest.csv \
+  --vdem-csv outputs/india_vdem_v16_rol_series.csv \
+  --out-csv outputs/wjp_wgi_vdem_triangulation_2014_2025.csv \
+  --out-png figures/wjp_cross_index_triangulation_2014_2025.png
+(cd outputs && shasum -a 256 -c SHA256SUMS.txt)

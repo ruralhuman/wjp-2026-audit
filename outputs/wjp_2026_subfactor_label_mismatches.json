@@ -1,0 +1,158 @@
+[
+  {
+    "year": "2012-2013",
+    "subfactor": "1.2",
+    "sheet_label": "1.2 Government powers are effectively limited by the legislature",
+    "hist_label": "1.2 Government powers are effectively limited by the judiciary"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "1.3",
+    "sheet_label": "1.3 Government powers are effectively limited by the judiciary",
+    "hist_label": "1.3 Government powers are effectively limited by independent auditing and review"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "1.4",
+    "sheet_label": "1.4 Government powers are effectively limited by independent auditing and review",
+    "hist_label": "1.4 Government officials are sanctioned for misconduct"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "1.5",
+    "sheet_label": "1.5 Government officials are sanctioned for misconduct",
+    "hist_label": "1.5 Government powers are subject to non-governmental checks"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "1.6",
+    "sheet_label": "1.6 Government powers are subject to non-governmental checks",
+    "hist_label": "1.6 Transition of power is subject to the law"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "3.1",
+    "sheet_label": "3.1 Crime is effectively controlled",
+    "hist_label": "3.1. Publicized laws and government data"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "3.2",
+    "sheet_label": "3.2 Civil conflict is effectively limited",
+    "hist_label": "3.2 Right to information"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "3.3",
+    "sheet_label": "3.3 People do not resort to violence to redress personal grievances",
+    "hist_label": "3.3 Civic participation"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "4.3",
+    "sheet_label": "4.3 Due process of law and rights of the accused",
+    "hist_label": "4.3 Due process of the law and rights of the accused"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "5.1",
+    "sheet_label": "5.1 The laws are publicized and accessible",
+    "hist_label": "5.1 Crime is effectively controlled"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "5.2",
+    "sheet_label": "5.2 The laws are stable",
+    "hist_label": "5.2 Civil conflict is effectively limited"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "5.3",
+    "sheet_label": "5.3 Right to petition the government and public participation",
+    "hist_label": "5.3 People do not resort to violence to redress personal grievances"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "6.5",
+    "sheet_label": "6.5 The Government does not expropriate without adequate compensation",
+    "hist_label": "6.5 The government does not expropriate without lawful process and adequate compensation"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "7.5",
+    "sheet_label": "7.5 Civil justice is not subject to unreasonable delays",
+    "hist_label": "7.5 Civil justice is not subject to unreasonable delay"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "7.6",
+    "sheet_label": "7.6 Civil justice is effectively enforced",
+    "hist_label": "7.6. Civil justice is effectively enforced"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "7.7",
+    "sheet_label": "7.7 ADRs are accessible, impartial, and effective",
+    "hist_label": "7.7 Alternative dispute resolution mechanisms are accessible, impartial, and effective"
+  },
+  {
+    "year": "2012-2013",
+    "subfactor": "8.7",
+    "sheet_label": "8.7 Due process of law and rights of the accused",
+    "hist_label": "8.7. Due process of the law and rights of the accused"
+  },
+  {
+    "year": "2014",
+    "subfactor": "3.1",
+    "sheet_label": "3.1. The laws are publicized and accessible",
+    "hist_label": "3.1. Publicized laws and government data"
+  },
+  {
+    "year": "2014",
+    "subfactor": "3.2",
+    "sheet_label": "3.2 The laws are stable",
+    "hist_label": "3.2 Right to information"
+  },
+  {
+    "year": "2014",
+    "subfactor": "3.3",
+    "sheet_label": "3.3 Right to petition the government and public participation",
+    "hist_label": "3.3 Civic participation"
+  },
+  {
+    "year": "2014",
+    "subfactor": "3.4",
+    "sheet_label": "3.4 Official information is available on request",
+    "hist_label": "3.4 Complaint mechanisms"
+  },
+  {
+    "year": "2014",
+    "subfactor": "4.3",
+    "sheet_label": "4.3 Due process of law and rights of the accused",
+    "hist_label": "4.3 Due process of the law and rights of the accused"
+  },
+  {
+    "year": "2014",
+    "subfactor": "6.5",
+    "sheet_label": "6.5 The Government does not expropriate without adequate compensation",
+    "hist_label": "6.5 The government does not expropriate without lawful process and adequate compensation"
+  },
+  {
+    "year": "2014",
+    "subfactor": "7.5",
+    "sheet_label": "7.5 Civil justice is not subject to unreasonable delays",
+    "hist_label": "7.5 Civil justice is not subject to unreasonable delay"
+  },
+  {
+    "year": "2014",
+    "subfactor": "7.7",
+    "sheet_label": "7.7 ADR is accessible, impartial, and effective",
+    "hist_label": "7.7 Alternative dispute resolution mechanisms are accessible, impartial, and effective"
+  },
+  {
+    "year": "2014",
+    "subfactor": "8.7",
+    "sheet_label": "8.7. Due process of law and rights of the accused",
+    "hist_label": "8.7. Due process of the law and rights of the accused"
+  }
+]

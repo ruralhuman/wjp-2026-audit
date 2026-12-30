@@ -1,0 +1,54 @@
+metric,total_rows,non_null_rows,missing_rows,missing_pct,india_non_null_years,india_first_val,india_last_val
+WJP Rule of Law Index: Overall Score,1627,1627,0,0.0,13,0.4562122951761987,0.48282308527664736
+Factor 1: Constraints on Government Powers,1627,1627,0,0.0,13,0.6091414532405595,0.5384544370696477
+1.1 Government powers are effectively limited by the legislature,1627,1627,0,0.0,13,0.71,0.623565433804441
+1.2 Government powers are effectively limited by the judiciary,1627,1627,0,0.0,13,0.67,0.5839855007804218
+1.3 Government powers are effectively limited by independent auditing and review,1627,1627,0,0.0,13,0.49,0.5083736531200034
+1.4 Government officials are sanctioned for misconduct,1627,1627,0,0.0,13,0.36,0.3434111956880015
+1.5 Government powers are subject to non-governmental checks,1627,1627,0,0.0,13,0.72,0.4990434656790233
+1.6 Transition of power is subject to the law,1627,1627,0,0.0,13,0.71,0.6723473733459953
+Factor 2: Absence of Corruption,1627,1627,0,0.0,13,0.31920474522255005,0.4044437733428684
+2.1 Government officials in the executive branch do not use public office for private gain,1627,1627,0,0.0,13,0.32,0.42217036900090266
+2.2 Government officials in the judicial branch do not use public office for private gain,1627,1627,0,0.0,13,0.49,0.4704158470538202
+2.3 Government officials in the police and the military do not use public office for private gain,1627,1626,1,0.06,13,0.29,0.4229417983193421
+2.4 Government officials in the legislative branch do not use public office for private gain,1627,1627,0,0.0,13,0.19,0.30224707899740855
+Factor 3: Open Government,1627,1627,0,0.0,13,0.4780906717724051,0.579758834652292
+3.1. Publicized laws and government data,1627,1627,0,0.0,13,0.43,0.5783485563839431
+3.2 Right to information,1627,1627,0,0.0,13,0.47,0.5497957764412253
+3.3 Civic participation,1627,1627,0,0.0,13,0.55,0.5062208891413653
+3.4 Complaint mechanisms,1627,1627,0,0.0,13,0.47,0.6846701166426343
+Factor 4: Fundamental Rights,1627,1627,0,0.0,13,0.5555645196941046,0.4432865745997777
+4.1 Equal treatment and absence of discrimination,1627,1627,0,0.0,13,0.45,0.4157730366704828
+4.2 The right to life and security of the person is effectively guaranteed,1627,1627,0,0.0,13,0.36,0.36844072011921053
+4.3 Due process of the law and rights of the accused,1627,1627,0,0.0,13,0.39,0.3763927994861433
+4.4 Freedom of opinion and expression is effectively guaranteed,1627,1627,0,0.0,13,0.73,0.4990434656790233
+4.5 Freedom of belief and religion is effectively guaranteed,1627,1627,0,0.0,13,0.72,0.4983970904969744
+4.6 Freedom from arbitrary interference with privacy is effectively guaranteed,1627,1621,6,0.37,13,0.49,0.4015328366742186
+4.7 Freedom of assembly and association is effectively guaranteed,1627,1627,0,0.0,13,0.75,0.49923746138713543
+4.8 Fundamental labor rights are effectively guaranteed,1627,1627,0,0.0,13,0.56,0.4874751862850335
+Factor 5: Order and Security,1627,1627,0,0.0,13,0.3934885442879721,0.6119896278805593
+5.1 Crime is effectively controlled,1627,1627,0,0.0,13,0.54,0.7915455688182939
+5.2 Civil conflict is effectively limited,1627,1626,1,0.06,13,0.33,0.7125
+5.3 People do not resort to violence to redress personal grievances,1627,1627,0,0.0,13,0.31,0.3319233148233841
+Factor 6: Regulatory Enforcement,1627,1627,0,0.0,13,0.40841647587740476,0.48042406602154664
+6.1 Government regulations are effectively enforced,1627,1627,0,0.0,13,0.31,0.40276088542730754
+6.2 Government regulations are applied and enforced without improper influence,1627,1627,0,0.0,13,0.35,0.4541642635967135
+6.3 Administrative proceedings are conducted without unreasonable delay,1627,1625,2,0.12,13,0.29,0.415115731118947
+6.4 Due process is respected in administrative proceedings,1627,1624,3,0.18,13,0.49,0.5204277486183704
+6.5 The government does not expropriate without lawful process and adequate compensation,1627,1627,0,0.0,13,0.6,0.6096517013463945
+Factor 7: Civil Justice,1627,1627,0,0.0,13,0.4461348747477904,0.4163101479576646
+7.1 People can access and afford civil justice,1627,1627,0,0.0,13,0.46,0.44749771642257363
+7.2 Civil justice is free of discrimination,1627,1626,1,0.06,13,0.5,0.3262456103675136
+7.3 Civil justice is free of corruption,1627,1627,0,0.0,13,0.47,0.4678035404753307
+7.4 Civil justice is free of improper government influence,1627,1627,0,0.0,13,0.68,0.5578772504043841
+7.5 Civil justice is not subject to unreasonable delay,1627,1627,0,0.0,13,0.2,0.192211464730613
+7.6. Civil justice is effectively enforced,1627,1627,0,0.0,13,0.26,0.35566702314423376
+"7.7 Alternative dispute resolution mechanisms are accessible, impartial, and effective",1627,1627,0,0.0,13,0.55,0.5668684301590037
+Factor 8: Criminal Justice,1627,1627,0,0.0,13,0.439657076566803,0.38791722068882245
+8.1 Criminal investigation system is effective,1627,1625,2,0.12,13,0.45,0.2540752822283425
+8.2 Criminal adjudication system is timely and effective,1627,1627,0,0.0,13,0.4,0.3875985780720378
+8.3 Correctional system is effective in reducing criminal behavior,1627,1617,10,0.61,13,0.39,0.3792698740806757
+8.4 Criminal system is impartial,1627,1626,1,0.06,13,0.35,0.346821501976453
+8.5 Criminal system is free of corruption,1627,1626,1,0.06,13,0.43,0.45524276533989
+8.6 Criminal system is free of improper government influence,1627,1627,0,0.0,13,0.67,0.5160197436382149
+8.7. Due process of the law and rights of the accused,1627,1627,0,0.0,13,0.39,0.3763927994861433
