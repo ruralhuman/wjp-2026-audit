@@ -32,3 +32,9 @@ python3 scripts/wjp_cross_index_triangulation.py \
   --out-csv outputs/wjp_wgi_vdem_triangulation_2014_2025.csv \
   --out-png figures/wjp_cross_index_triangulation_2014_2025.png
 (cd outputs && shasum -a 256 -c SHA256SUMS.txt)
+
+## Methodological Caveats & Flaw Checks
+
+* **Level correlations vs. first differences:** High 2014–2025 Spearman rank correlations on WJP Factors 1, 4, and 8 against V-Dem `v2x_rule` or WGI `VA` do not hold in first differences (`rho_first_diff` is negative for Constraints and Criminal Justice vs. `v2x_rule`, and `+0.083` for Fundamental Rights vs. `VA`), pointing to shared secular drift rather than synchronous annual shocks.
+* **Circularity & overlap flags:** Keep `circularity_or_overlap_flag` visible in `outputs/flaw_checks/step3_triangulation_robustness.csv`—especially on WGI `VA` (which ingests V-Dem inputs) and cross-vintage `RL` vs. `v2x_rule` comparisons.
+* **Vintage revisions & coverage expansion:** Factor in the 2023 WGI `RL` revision (`-0.2550` in `WGI_2026 - WGI_2024`), `VA` revision (`-0.1892`), and WJP's country-coverage expansion from `97` to `143` jurisdictions alongside the `2017-2018` bin.

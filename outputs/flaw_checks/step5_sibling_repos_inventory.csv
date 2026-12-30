@@ -1,0 +1,5 @@
+repo,exists_locally,has_readme,has_outputs,has_archive
+vdem-v16-audit-india,False,False,False,False
+wgi-sovereign-audit,True,True,True,True
+grier-2026-india-audit,True,True,True,True
+wjp-2026-audit,True,True,True,True
