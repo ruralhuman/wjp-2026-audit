@@ -32,6 +32,7 @@ python3 scripts/wjp_cross_index_triangulation.py \
   --out-csv outputs/wjp_wgi_vdem_triangulation_2014_2025.csv \
   --out-png figures/wjp_cross_index_triangulation_2014_2025.png
 (cd outputs && shasum -a 256 -c SHA256SUMS.txt)
+```
 
 ## Methodological Caveats & Flaw Checks
 
