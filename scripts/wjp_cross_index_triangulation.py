@@ -220,7 +220,7 @@ def main() -> None:
     # Refresh outputs/SHA256SUMS.txt if out_csv is inside outputs/
     out_dir = Path("outputs")
     if out_dir.exists():
-        files = sorted(p.name for p in out_dir.iterdir() if p.is_file() and p.name != "SHA256SUMS.txt")
+        files = sorted(p.name for p in out_dir.iterdir() if p.is_file() and p.name != "SHA256SUMS.txt" and not p.name.startswith("."))
         (out_dir / "SHA256SUMS.txt").write_text(
             "\n".join(f"{hashlib.sha256((out_dir / fn).read_bytes()).hexdigest()}  {fn}" for fn in files) + "\n",
             encoding="utf-8",

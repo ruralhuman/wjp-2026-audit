@@ -179,7 +179,7 @@ def main() -> None:
         print(f"  {s.get('sheet')}: india_rows={s.get('india_rows', 'n/a')}, cols={s.get('cols', 'n/a')}")
 
     # Append output hashes
-    out_files = sorted(p.name for p in OUT_DIR.iterdir() if p.is_file() and p.name != "SHA256SUMS.txt")
+    out_files = sorted(p.name for p in OUT_DIR.iterdir() if p.is_file() and p.name != "SHA256SUMS.txt" and not p.name.startswith("."))
     lines = []
     import hashlib
     for fn in out_files:
