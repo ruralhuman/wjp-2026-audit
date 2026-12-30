@@ -1,0 +1,149 @@
+import hashlib
+import json
+from pathlib import Path
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+
+def resolve_col(df: pd.DataFrame, name: str):
+    if name in df.columns:
+        return name
+    cands = [c for c in df.columns if name.lower() in c.lower()]
+    return cands[0] if cands else None
+
+
+def bh_fdr(pvals):
+    p = np.asarray(pvals, dtype=float)
+    n = len(p)
+    order = np.argsort(p)
+    q = np.empty(n, dtype=float)
+    prev = 1.0
+    for rank_rev, idx in enumerate(reversed(order)):
+        rank = n - rank_rev
+        val = min(prev, p[idx] * n / rank)
+        q[idx] = val
+        prev = val
+    return q
+
+
+def ar1_residuals(s: pd.Series):
+    s = s.dropna().astype(float)
+    if len(s) < 4:
+        return np.array([]), np.nan
+    x_lag = s.iloc[:-1].to_numpy()
+    x_cur = s.iloc[1:].to_numpy()
+    slope, intercept, *_ = stats.linregress(x_lag, x_cur)
+    resid = x_cur - (intercept + slope * x_lag)
+    return resid, float(slope)
+
+
+def main():
+    root = Path(".")
+    out_dir = root / "outputs"
+    flaw_dir = out_dir / "flaw_checks"
+    flaw_dir.mkdir(parents=True, exist_ok=True)
+
+    # 1. DiD sign & peer-shock flags
+    did = pd.read_csv(flaw_dir / "step1_did_attribution.csv")
+    eps = 1e-12
+    sign_a = np.where(did["india_delta_prev"].abs() <= eps, 0, np.sign(did["india_delta_prev"]))
+    sign_d = np.where(did["did_vs_median_prev"].abs() <= eps, 0, np.sign(did["did_vs_median_prev"]))
+    did["sign_flip"] = (sign_a != sign_d) & (sign_a != 0) & (sign_d != 0)
+    did["peer_dominant_gt_75"] = did["peer_share_of_did_mag"].fillna(0) > 0.75
+    did["flagged"] = did["sign_flip"] | did["peer_dominant_gt_75"]
+    did[did["flagged"]].to_csv(flaw_dir / "step1_did_sign_and_peer_flags.csv", index=False)
+
+    # 2. FDR, 1-year lags/leads, and AR(1) residuals
+    tri = pd.read_csv(out_dir / "wjp_wgi_vdem_triangulation_2014_2025.csv")
+    rob = pd.read_csv(flaw_dir / "step3_triangulation_robustness.csv")
+    lag_rows = []
+    for _, r in rob.iterrows():
+        ca = resolve_col(tri, str(r["col_a_resolved"]))
+        cb = resolve_col(tri, str(r["col_b_resolved"]))
+        sub = tri[["year", ca, cb]].copy()
+        sub["year_num"] = pd.to_numeric(sub["year"], errors="coerce")
+        sub = sub.dropna(subset=["year_num"]).sort_values("year_num").reset_index(drop=True)
+        a = sub[ca].astype(float)
+        b = sub[cb].astype(float)
+        lag1 = pd.concat([a, b.shift(1)], axis=1).dropna()
+        lead1 = pd.concat([a, b.shift(-1)], axis=1).dropna()
+        rho_lag1, p_lag1 = stats.spearmanr(lag1.iloc[:, 0], lag1.iloc[:, 1]) if len(lag1) >= 4 else (np.nan, np.nan)
+        rho_lead1, p_lead1 = stats.spearmanr(lead1.iloc[:, 0], lead1.iloc[:, 1]) if len(lead1) >= 4 else (np.nan, np.nan)
+        ra, phi_a = ar1_residuals(a)
+        rb, phi_b = ar1_residuals(b)
+        m = min(len(ra), len(rb))
+        rho_ar1, p_ar1 = stats.spearmanr(ra[:m], rb[:m]) if m >= 4 else (np.nan, np.nan)
+        lag_rows.append({
+            "pair": r["pair"],
+            "p_level": r["p_level"],
+            "p_first_diff": r["p_first_diff"],
+            "rho_lag1_b": rho_lag1,
+            "p_lag1_b": p_lag1,
+            "rho_lead1_b": rho_lead1,
+            "p_lead1_b": p_lead1,
+            "ar1_phi_a": phi_a,
+            "ar1_phi_b": phi_b,
+            "rho_ar1_resid": rho_ar1,
+            "p_ar1_resid": p_ar1,
+        })
+    lag_df = pd.DataFrame(lag_rows)
+    lag_df["q_level_bh"] = bh_fdr(lag_df["p_level"].fillna(1.0))
+    lag_df["q_first_diff_bh"] = bh_fdr(lag_df["p_first_diff"].fillna(1.0))
+    lag_df.to_csv(flaw_dir / "step2_triangulation_fdr_lags_ar1.csv", index=False)
+
+    # 3. 2012-2013 remapping, boundary scores, duplicates & 2025->2026 deltas
+    swaps = pd.read_csv(flaw_dir / "step2_subfactor_swaps_and_mismatches.csv")
+    swaps[["subfactor", "sheet_label", "hist_label", "india_sheet_score", "india_hist_score", "diff_sheet_minus_hist", "label_mismatch"]].drop_duplicates().to_csv(
+        flaw_dir / "step3_2012_2013_label_map_matrix.csv", index=False
+    )
+    hist = pd.read_csv(out_dir / "india_wjp_2026_historical_long.csv")
+    hist["year_str"] = hist["year"].astype(str).str.strip()
+    piv = hist.pivot_table(index="metric", columns="year_str", values="india_score", aggfunc="first")
+    hist[(hist["india_score"] <= 0.01) | (hist["india_score"] >= 0.99)][["year_str", "metric", "india_score"]].to_csv(
+        flaw_dir / "step3_boundary_scores.csv", index=False
+    )
+    cols = list(piv.columns)
+    dup_pairs = []
+    for i in range(1, len(cols)):
+        prev_c, cur_c = cols[i - 1], cols[i]
+        eq = (piv[cur_c] - piv[prev_c]).abs() == 0
+        for m in piv.index[eq]:
+            dup_pairs.append({"metric": m, "prev_year": prev_c, "curr_year": cur_c, "score": piv.loc[m, cur_c]})
+    pd.DataFrame(dup_pairs).to_csv(flaw_dir / "step3_exact_adjacent_duplicates.csv", index=False)
+    if "2025" in piv.columns and "2026" in piv.columns:
+        d26 = (piv["2026"] - piv["2025"]).reset_index()
+        d26.columns = ["metric", "delta_25_26"]
+        d26["abs_delta"] = d26["delta_25_26"].abs()
+        d26["regime"] = np.where(
+            d26["abs_delta"] == 0, "exact_zero_carry_or_lock",
+            np.where(d26["abs_delta"] < 1e-4, "near_zero_micro_delta", "material_move")
+        )
+        d26.to_csv(flaw_dir / "step3_2025_2026_delta_audit.csv", index=False)
+
+    # 4. WGI vintage reference & 2026 peer gaps
+    rev = pd.read_csv(out_dir / "wgi_2023_vintage_revision_2024_vs_2026.csv")
+    rev.to_csv(flaw_dir / "step4_wgi_2023_revision_ref.csv", index=False)
+    peer = pd.read_csv(out_dir / "india_wjp_2026_peer_cohort_full.csv")
+    peer["year_str"] = peer["year"].astype(str).str.strip()
+    peer[peer["year_str"] == "2026"][
+        ["metric", "india_score", "global_median", "g20_ex_india_median", "income_ex_india_median", "india_minus_g20", "india_minus_income"]
+    ].head(5).to_csv(flaw_dir / "step4_wjp_2026_peer_gaps_ref.csv", index=False)
+
+    # 5. Schema invariants & SHA-256 manifest refresh
+    assert hist["india_score"].dropna().between(0.0, 1.0).all(), "WJP score out of [0, 1]"
+    assert not hist.duplicated(subset=["year", "metric"]).any(), "Duplicate (year, metric)"
+    existing = [
+        line for line in (out_dir / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()
+        if line.strip() and "flaw_checks/" not in line
+    ]
+    flaw_lines = [
+        f"{hashlib.sha256(p.read_bytes()).hexdigest()}  flaw_checks/{p.name}"
+        for p in sorted(flaw_dir.glob("*.csv"))
+    ]
+    (out_dir / "SHA256SUMS.txt").write_text("\n".join(existing + flaw_lines) + "\n", encoding="utf-8")
+    print(f"Saved flaw_checks outputs and updated outputs/SHA256SUMS.txt ({len(flaw_lines)} flaw_checks CSVs).")
+
+
+if __name__ == "__main__":
+    main()

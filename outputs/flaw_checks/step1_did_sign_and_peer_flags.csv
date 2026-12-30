@@ -1,0 +1,200 @@
+year,metric,india_delta_prev,peer_median_delta_prev,did_vs_median_prev,peer_share_of_did_mag,did_abs_err,sign_flip,peer_dominant_gt_75,flagged
+2012-2013,1.1 Government powers are effectively limited by the legislature,,,,,,True,False,True
+2014,1.1 Government powers are effectively limited by the legislature,-0.02081578291123387,-0.03473775006119917,0.013921967149965297,0.6253022661661654,0.0,True,False,True
+2015,1.1 Government powers are effectively limited by the legislature,0.0057847829112338545,0.01436025006119912,-0.008575467149965266,0.7128432145457437,0.0,True,False,True
+2019,1.1 Government powers are effectively limited by the legislature,-0.004275627120544523,-0.020275588062875216,0.015999960942330693,0.8258486560196011,0.0,True,True,True
+2023,1.1 Government powers are effectively limited by the legislature,-0.003004076415866863,-0.004107289715561624,0.0011032132996947608,0.5775669034124921,0.0,True,False,True
+2024,1.1 Government powers are effectively limited by the legislature,-0.0006721229533801498,-0.004244758369228774,0.003572635415848624,0.8633029944632632,0.0,True,True,True
+2012-2013,1.2 Government powers are effectively limited by the judiciary,,,,,,True,False,True
+2014,1.2 Government powers are effectively limited by the judiciary,0.001110314077285679,0.0015250547569782835,-0.00041474067969260453,0.5786874069201092,0.0,True,False,True
+2017-2018,1.2 Government powers are effectively limited by the judiciary,-0.008616999999999986,-0.02923600000000004,0.020619000000000054,0.7723562201146545,0.0,True,True,True
+2020,1.2 Government powers are effectively limited by the judiciary,-0.004648242179906559,-0.009537688984035175,0.0048894468041286165,0.6723343623912674,0.0,True,False,True
+2023,1.2 Government powers are effectively limited by the judiciary,-0.000511695428139225,-0.0042845669720217305,0.0037728715438825056,0.8933137127522354,0.0,True,True,True
+2012-2013,1.3 Government powers are effectively limited by independent auditing and review,,,,,,True,False,True
+2019,1.3 Government powers are effectively limited by independent auditing and review,-0.01760470057439667,-0.023122550774050565,0.005517850199653895,0.5677415000639893,0.0,True,False,True
+2025,1.3 Government powers are effectively limited by independent auditing and review,-0.004922098906873895,-0.010664298593188237,0.005742199686314342,0.6842054806536101,0.0,True,False,True
+2012-2013,1.4 Government officials are sanctioned for misconduct,,,,,,True,False,True
+2016,1.4 Government officials are sanctioned for misconduct,0.0019180000000000308,-0.02687649999999997,0.0287945,0.9333900571289645,0.0,False,True,True
+2017-2018,1.4 Government officials are sanctioned for misconduct,-0.0010050000000000336,-0.005101000000000022,0.0040959999999999885,0.8354077956108705,0.0,True,True,True
+2023,1.4 Government officials are sanctioned for misconduct,-0.0036548317306850375,-0.004094859340514179,0.00044002760982914113,0.5283900097298362,0.0,True,False,True
+2012-2013,1.5 Government powers are subject to non-governmental checks,,,,,,True,False,True
+2016,1.5 Government powers are subject to non-governmental checks,-0.00045399999999995444,0.00307449999999998,-0.0035284999999999345,0.8713334278021928,0.0,False,True,True
+2026,1.5 Government powers are subject to non-governmental checks,-5.92454062919856e-07,-0.008728851449523845,0.008728258995460925,0.9999321315229855,0.0,True,True,True
+2012-2013,1.6 Transition of power is subject to the law,,,,,,True,False,True
+2015,1.6 Transition of power is subject to the law,-0.005701762816851086,-0.007201125827634658,0.001499363010783572,0.5581018348718505,0.0,True,False,True
+2016,1.6 Transition of power is subject to the law,0.00934899999999994,0.01571149999999999,-0.006362500000000049,0.6269427984278061,0.0,True,False,True
+2023,1.6 Transition of power is subject to the law,-0.0063536580451221125,-0.011146857253770737,0.004793199208648624,0.6369445163980931,0.0,True,False,True
+2025,1.6 Transition of power is subject to the law,-0.005427249734443973,-0.008263914751214574,0.002836665016770601,0.6035947314686781,0.0,True,False,True
+2012-2013,2.1 Government officials in the executive branch do not use public office for private gain,,,,,,True,False,True
+2017-2018,2.1 Government officials in the executive branch do not use public office for private gain,-0.006250000000000033,-0.014571000000000056,0.008321000000000023,0.6998222947985204,0.0,True,False,True
+2019,2.1 Government officials in the executive branch do not use public office for private gain,-0.009960245906800502,-0.02592420805678941,0.01596396214998891,0.7224356286177116,0.0,True,False,True
+2022,2.1 Government officials in the executive branch do not use public office for private gain,0.00017482366374621527,-0.011190446031693946,0.011365269695440161,0.9846177285334148,0.0,False,True,True
+2012-2013,2.2 Government officials in the judicial branch do not use public office for private gain,,,,,,True,False,True
+2015,2.2 Government officials in the judicial branch do not use public office for private gain,0.0025940316536338104,0.05218808323159985,-0.049594051577966036,0.952648201715684,0.0,True,True,True
+2022,2.2 Government officials in the judicial branch do not use public office for private gain,-0.009297230436453807,-0.013566948029563042,0.004269717593109235,0.5933713319167653,0.0,True,False,True
+2026,2.2 Government officials in the judicial branch do not use public office for private gain,-0.0016400770897080363,-0.014386294023811086,0.01274621693410305,0.897663851779612,0.0,True,True,True
+2012-2013,2.3 Government officials in the police and the military do not use public office for private gain,,,,,,True,False,True
+2019,2.3 Government officials in the police and the military do not use public office for private gain,0.0031065391948604804,-0.030825059362414087,0.03393159855727457,0.9084470131987202,0.0,False,True,True
+2022,2.3 Government officials in the police and the military do not use public office for private gain,-0.0021265917052047945,-0.005763247051276288,0.0036366553460714934,0.7304644909938226,0.0,True,False,True
+2024,2.3 Government officials in the police and the military do not use public office for private gain,0.0028555439253826753,0.004156741083584992,-0.0013011971582023163,0.5927798254447929,0.0,True,False,True
+2012-2013,2.4 Government officials in the legislative branch do not use public office for private gain,,,,,,True,False,True
+2015,2.4 Government officials in the legislative branch do not use public office for private gain,-0.007979512317337012,-0.008760777333008452,0.0007812650156714396,0.523334871498335,0.0,True,False,True
+2012-2013,3.1. Publicized laws and government data,,,,,,True,False,True
+2015,3.1. Publicized laws and government data,0.0078662819947114,-0.059524542333386,0.0673908243280974,0.8832736938130656,0.0,False,True,True
+2016,3.1. Publicized laws and government data,0.010984649435736515,-0.04146762086642514,0.05245227030216165,0.7905781890382003,0.0,False,True,True
+2019,3.1. Publicized laws and government data,-0.005441098065416705,-0.03212188724794157,0.026680789182524867,0.8551473473147587,0.0,True,True,True
+2021,3.1. Publicized laws and government data,0.006243328567775985,0.019587989739938028,-0.013344661172162042,0.7583039125838367,0.0,True,True,True
+2023,3.1. Publicized laws and government data,-0.0010142496472692608,-0.0020362126161990735,0.0010219629689298126,0.6675095248953932,0.0,True,False,True
+2012-2013,3.2 Right to information,,,,,,True,False,True
+2019,3.2 Right to information,-0.017356414532604725,-0.02861456082273317,0.011258146290128446,0.6224484166705984,0.0,True,False,True
+2020,3.2 Right to information,-0.008548119791869868,-0.012767854644042065,0.004219734852172197,0.5989805759257956,0.0,True,False,True
+2022,3.2 Right to information,-0.0021110030748613395,0.006526849142776903,-0.008637852217638242,0.755610188543081,0.0,False,True,True
+2023,3.2 Right to information,-0.004850259344623464,-0.008613113172198206,0.0037628538275747414,0.6397441028565942,0.0,True,False,True
+2012-2013,3.3 Civic participation,,,,,,True,False,True
+2015,3.3 Civic participation,0.07911995033078889,0.1588118617067643,-0.07969191137597542,0.6674679621306745,0.0,True,False,True
+2016,3.3 Civic participation,0.002224779360158524,-0.007385417151108409,0.009610196511266933,0.7684980366894467,0.0,False,True,True
+2020,3.3 Civic participation,0.0010382902710492914,0.0018013162344150402,-0.0007630259633657488,0.6343541722941959,0.0,True,False,True
+2024,3.3 Civic participation,-0.005640003045417785,-0.013330012875726882,0.007690009830309097,0.702688544444961,0.0,True,False,True
+2012-2013,3.4 Complaint mechanisms,,,,,,True,False,True
+2021,3.4 Complaint mechanisms,-0.0014227653794915973,0.014246174277422252,-0.01566893965691385,0.9091983624518071,0.0,False,True,True
+2022,3.4 Complaint mechanisms,-0.011511685352940337,-0.011922723538444702,0.00041103818550436433,0.5087699712719331,0.0,True,False,True
+2023,3.4 Complaint mechanisms,-0.0002530251176481313,-0.0038294698566364582,0.003576444738988327,0.9380219402003132,0.0,True,True,True
+2012-2013,4.1 Equal treatment and absence of discrimination,,,,,,True,False,True
+2024,4.1 Equal treatment and absence of discrimination,0.000804235966802791,0.006217107194615101,-0.00541287122781231,0.885458387617052,0.0,True,True,True
+2012-2013,4.2 The right to life and security of the person is effectively guaranteed,,,,,,True,False,True
+2014,4.2 The right to life and security of the person is effectively guaranteed,-0.023240516818092527,-0.029817733863565787,0.00657721704547326,0.5619810958802204,0.0,True,False,True
+2016,4.2 The right to life and security of the person is effectively guaranteed,0.016720999999999986,0.033717,-0.01699600000000001,0.6684840794638964,0.0,True,False,True
+2024,4.2 The right to life and security of the person is effectively guaranteed,0.001038137941469952,-0.008121507836118091,0.009159645777588044,0.8866617807415562,0.0,False,True,True
+2012-2013,4.3 Due process of the law and rights of the accused,,,,,,True,False,True
+2014,4.3 Due process of the law and rights of the accused,-0.014501584843721715,-0.05067428001166341,0.03617269516794169,0.7775006917683651,0.0,True,True,True
+2021,4.3 Due process of the law and rights of the accused,-0.0030438790101554036,0.011145463793954091,-0.014189342804109495,0.7854813255146785,0.0,False,True,True
+2025,4.3 Due process of the law and rights of the accused,0.0038106846783468873,0.004438955301942993,-0.0006282706235961055,0.5380786691963029,0.0,True,False,True
+2012-2013,4.4 Freedom of opinion and expression is effectively guaranteed,,,,,,True,False,True
+2026,4.4 Freedom of opinion and expression is effectively guaranteed,-5.92454062919856e-07,-0.008728851449523845,0.008728258995460925,0.9999321315229855,0.0,True,True,True
+2012-2013,4.5 Freedom of belief and religion is effectively guaranteed,,,,,,True,False,True
+2014,4.5 Freedom of belief and religion is effectively guaranteed,0.0010728804717583529,-0.008927119528241656,0.010000000000000009,0.8927119528241648,0.0,False,True,True
+2021,4.5 Freedom of belief and religion is effectively guaranteed,0.002869947325668143,0.0199486734888481,-0.017078726163179958,0.8742278357225515,0.0,True,True,True
+2012-2013,4.6 Freedom from arbitrary interference with privacy is effectively guaranteed,,,,,,True,False,True
+2015,4.6 Freedom from arbitrary interference with privacy is effectively guaranteed,-0.025526202576034718,-0.03444309894651609,0.008916896370481375,0.574345507985684,0.0,True,False,True
+2024,4.6 Freedom from arbitrary interference with privacy is effectively guaranteed,0.0026010001022923057,-0.009592712317138707,0.012193712419431013,0.7866933372852437,0.0,False,True,True
+2025,4.6 Freedom from arbitrary interference with privacy is effectively guaranteed,-0.004678300418841375,-0.009412034394224167,0.004733733975382792,0.6679780515574884,0.0,True,False,True
+2012-2013,4.7 Freedom of assembly and association is effectively guaranteed,,,,,,True,False,True
+2015,4.7 Freedom of assembly and association is effectively guaranteed,0.010279211741478389,0.011912271469604496,-0.0016330597281261072,0.5367947404099273,0.0,True,False,True
+2017-2018,4.7 Freedom of assembly and association is effectively guaranteed,-0.03205199999999997,-0.04031499999999999,0.00826300000000002,0.5570909392402617,0.0,True,False,True
+2020,4.7 Freedom of assembly and association is effectively guaranteed,-0.0005377408565799824,-0.008847741181222557,0.008310000324642575,0.9427050358826443,0.0,True,True,True
+2024,4.7 Freedom of assembly and association is effectively guaranteed,-0.007141341617830088,-0.007300416002225307,0.00015907438439521915,0.5055074454432856,0.0,True,False,True
+2026,4.7 Freedom of assembly and association is effectively guaranteed,-0.011394262614178197,-0.015443543183161434,0.004049280568983238,0.5754398589728343,0.0,True,False,True
+2012-2013,4.8 Fundamental labor rights are effectively guaranteed,,,,,,True,False,True
+2015,4.8 Fundamental labor rights are effectively guaranteed,-0.0031006501015579113,0.02086417804176477,-0.02396482814332268,0.870616635219984,0.0,False,True,True
+2020,4.8 Fundamental labor rights are effectively guaranteed,-0.0005885671601177922,-0.005202913192237424,0.004614346032119632,0.8983736239598153,0.0,True,True,True
+2021,4.8 Fundamental labor rights are effectively guaranteed,-0.0044407753239257275,-0.009405132264616256,0.004964356940690529,0.6792716334752488,0.0,True,False,True
+2022,4.8 Fundamental labor rights are effectively guaranteed,-0.0003141052508291997,0.007690571422314885,-0.008004676673144084,0.9607597828550613,0.0,False,True,True
+2025,4.8 Fundamental labor rights are effectively guaranteed,0.00044322901678106597,-0.010331850455701286,0.010775079472482352,0.9588653598413827,0.0,False,True,True
+2012-2013,5.1 Crime is effectively controlled,,,,,,True,False,True
+2025,5.1 Crime is effectively controlled,-0.0009174488773761036,-0.006310085499442009,0.005392636622065905,0.8730619835833965,0.0,True,True,True
+2026,5.1 Crime is effectively controlled,0.0035402176319295764,0.005133418395390166,-0.0015932007634605894,0.5918415736170167,0.0,True,False,True
+2012-2013,5.2 Civil conflict is effectively limited,,,,,,True,False,True
+2012-2013,5.3 People do not resort to violence to redress personal grievances,,,,,,True,False,True
+2023,5.3 People do not resort to violence to redress personal grievances,-0.0006674315824601873,-0.002723723593119398,0.002056292010659211,0.8031845940679739,0.0,True,True,True
+2012-2013,6.1 Government regulations are effectively enforced,,,,,,True,False,True
+2014,6.1 Government regulations are effectively enforced,0.025321386717085115,0.02558520048541313,-0.00026381376832801395,0.502591155514694,0.0,True,False,True
+2020,6.1 Government regulations are effectively enforced,0.0022318168778481806,0.006657593021664132,-0.0044257761438159515,0.7489353170708641,0.0,True,False,True
+2021,6.1 Government regulations are effectively enforced,-0.008444007871796222,-0.011893424360320481,0.0034494164885242595,0.5848046215755047,0.0,True,False,True
+2023,6.1 Government regulations are effectively enforced,0.0030807174894908473,0.005972837257422592,-0.0028921197679317445,0.659722885031304,0.0,True,False,True
+2012-2013,6.2 Government regulations are applied and enforced without improper influence,,,,,,True,False,True
+2023,6.2 Government regulations are applied and enforced without improper influence,0.005563625821681628,0.00941245111973743,-0.0038488252980558024,0.6284991160606012,0.0,True,False,True
+2024,6.2 Government regulations are applied and enforced without improper influence,-0.003665355979798113,-0.004957988561675952,0.0012926325818778395,0.5749496077572286,0.0,True,False,True
+2012-2013,6.3 Administrative proceedings are conducted without unreasonable delay,,,,,,True,False,True
+2014,6.3 Administrative proceedings are conducted without unreasonable delay,-0.0452772485782062,-0.06325409545780353,0.01797684687959733,0.5828186872615931,0.0,True,False,True
+2012-2013,6.4 Due process is respected in administrative proceedings,,,,,,True,False,True
+2021,6.4 Due process is respected in administrative proceedings,0.011568265705387049,0.012592753813742696,-0.0010244881083556479,0.5212012598960176,0.0,True,False,True
+2012-2013,6.5 The government does not expropriate without lawful process and adequate compensation,,,,,,True,False,True
+2014,6.5 The government does not expropriate without lawful process and adequate compensation,-0.023165572418136104,-0.030679961550143298,0.007514389132007193,0.569777273788704,0.0,True,False,True
+2012-2013,7.1 People can access and afford civil justice,,,,,,True,False,True
+2015,7.1 People can access and afford civil justice,0.07432574926201607,0.08269393321226104,-0.008368183950244967,0.526646926736767,0.0,True,False,True
+2016,7.1 People can access and afford civil justice,0.0026902685166425577,0.006639141283021233,-0.003948872766378675,0.7116357224720145,0.0,True,False,True
+2019,7.1 People can access and afford civil justice,-0.002445435471410795,-0.014527952697214963,0.012082517225804168,0.8559253198526957,0.0,True,True,True
+2012-2013,7.2 Civil justice is free of discrimination,,,,,,True,False,True
+2021,7.2 Civil justice is free of discrimination,-0.004906493025749581,-0.021768222726157527,0.016861729700407946,0.8160620314989189,0.0,True,True,True
+2012-2013,7.3 Civil justice is free of corruption,,,,,,True,False,True
+2015,7.3 Civil justice is free of corruption,-0.00765666081669425,-0.015121175042283275,0.007464514225589025,0.6638547725034862,0.0,True,False,True
+2016,7.3 Civil justice is free of corruption,0.018406000000000033,0.041074000000000055,-0.02266800000000002,0.690551445864156,0.0,True,False,True
+2017-2018,7.3 Civil justice is free of corruption,0.0007119999999999904,-0.031550999999999996,0.032262999999999986,0.9779313764993959,0.0,False,True,True
+2022,7.3 Civil justice is free of corruption,-0.005358700322368071,-0.016519731881797783,0.011161031559429713,0.7550692722238239,0.0,True,True,True
+2012-2013,7.4 Civil justice is free of improper government influence,,,,,,True,False,True
+2014,7.4 Civil justice is free of improper government influence,-0.08264458845656686,-0.0929920546998469,0.010347466243280035,0.5294570257587565,0.0,True,False,True
+2016,7.4 Civil justice is free of improper government influence,0.017794000000000088,0.01798050000000001,-0.00018649999999992284,0.5026066052635246,0.0,True,False,True
+2026,7.4 Civil justice is free of improper government influence,-0.006834347025078902,-0.01339234412086937,0.006557997095790469,0.6621124544907124,0.0,True,False,True
+2012-2013,7.5 Civil justice is not subject to unreasonable delay,,,,,,True,False,True
+2014,7.5 Civil justice is not subject to unreasonable delay,0.04584892125074305,0.08043574544542126,-0.034586824194678206,0.6369399195465776,0.0,True,False,True
+2016,7.5 Civil justice is not subject to unreasonable delay,0.015570627327278014,0.017561055673199766,-0.001990428345921752,0.5300381412241124,0.0,True,False,True
+2021,7.5 Civil justice is not subject to unreasonable delay,0.0004918395909505879,-0.004932312654007565,0.0054241522449581525,0.9093241544966291,0.0,False,True,True
+2022,7.5 Civil justice is not subject to unreasonable delay,-0.0030777033954826616,-0.014921432047600824,0.011843728652118163,0.8290082651350164,0.0,True,True,True
+2023,7.5 Civil justice is not subject to unreasonable delay,0.00048078393367698147,-0.014739350243518246,0.015220134177195227,0.9684113209463453,0.0,False,True,True
+2012-2013,7.6. Civil justice is effectively enforced,,,,,,True,False,True
+2026,7.6. Civil justice is effectively enforced,6.814994891740644e-05,-0.004134524225409608,0.004202674174327015,0.9837841464528191,0.0,False,True,True
+2012-2013,"7.7 Alternative dispute resolution mechanisms are accessible, impartial, and effective",,,,,,True,False,True
+2021,"7.7 Alternative dispute resolution mechanisms are accessible, impartial, and effective",-0.001781281640264698,0.006562845649390026,-0.008344127289654724,0.7865227149071444,0.0,False,True,True
+2022,"7.7 Alternative dispute resolution mechanisms are accessible, impartial, and effective",-0.0005402590070600066,-0.013719917221563516,0.013179658214503509,0.9621141423220577,0.0,True,True,True
+2024,"7.7 Alternative dispute resolution mechanisms are accessible, impartial, and effective",0.0005390140878516192,0.002084843292574523,-0.0015458292047229039,0.7945718803649009,0.0,True,True,True
+2012-2013,8.1 Criminal investigation system is effective,,,,,,True,False,True
+2014,8.1 Criminal investigation system is effective,-0.016187873961710952,-0.12447124251180286,0.10828336855009191,0.8849141501272039,0.0,True,True,True
+2025,8.1 Criminal investigation system is effective,-0.0009377315794054097,0.0034824171290434025,-0.004420148708448812,0.7878506717176732,0.0,False,True,True
+2012-2013,8.2 Criminal adjudication system is timely and effective,,,,,,True,False,True
+2014,8.2 Criminal adjudication system is timely and effective,-0.04062298939927145,-0.04702401616689239,0.006401026767620943,0.5365159467016182,0.0,True,False,True
+2016,8.2 Criminal adjudication system is timely and effective,0.013266602715839904,0.021432420571033395,-0.008165817855193491,0.6176663934843756,0.0,True,False,True
+2022,8.2 Criminal adjudication system is timely and effective,0.0016422152268383838,-0.009022902919295694,0.010665118146134078,0.8460199686176324,0.0,False,True,True
+2023,8.2 Criminal adjudication system is timely and effective,-0.005133860587993089,-0.009545298953170744,0.004411438365177656,0.6502619531045677,0.0,True,False,True
+2012-2013,8.3 Correctional system is effective in reducing criminal behavior,,,,,,True,False,True
+2014,8.3 Correctional system is effective in reducing criminal behavior,0.005214722350932122,-0.049027579844185265,0.05424230219511739,0.9038624442566244,0.0,False,True,True
+2016,8.3 Correctional system is effective in reducing criminal behavior,-0.012437000000000031,-0.018108000000000013,0.005670999999999982,0.592830250450155,0.0,True,False,True
+2023,8.3 Correctional system is effective in reducing criminal behavior,-0.00011496989214337949,-0.0013477861366281152,0.0012328162444847357,0.921401867514477,0.0,True,True,True
+2012-2013,8.4 Criminal system is impartial,,,,,,True,False,True
+2015,8.4 Criminal system is impartial,0.008500480594007043,0.010703293917532275,-0.0022028133235252323,0.5573536551942325,0.0,True,False,True
+2012-2013,8.5 Criminal system is free of corruption,,,,,,True,False,True
+2020,8.5 Criminal system is free of corruption,-0.011030552149254691,-0.011413628440618884,0.00038307629136419274,0.5085339781024804,0.0,True,False,True
+2024,8.5 Criminal system is free of corruption,0.0060934239004722945,0.009029967661601912,-0.0029365437611296175,0.5970861512471103,0.0,True,False,True
+2012-2013,8.6 Criminal system is free of improper government influence,,,,,,True,False,True
+2014,8.6 Criminal system is free of improper government influence,-0.04478279110278127,-0.09064934564796112,0.04586655454517985,0.6693340873355468,0.0,True,False,True
+2015,8.6 Criminal system is free of improper government influence,-0.0009062088972188187,-0.08788465435203885,0.08697844545482003,0.9897938947313208,0.0,True,True,True
+2016,8.6 Criminal system is free of improper government influence,-0.019114999999999993,0.07110300000000003,-0.09021800000000002,0.7881243210889181,0.0,False,True,True
+2017-2018,8.6 Criminal system is free of improper government influence,0.004013000000000044,-0.024337000000000053,0.028350000000000097,0.858447971781304,0.0,False,True,True
+2020,8.6 Criminal system is free of improper government influence,-0.021176537138062557,-0.02242342496123295,0.001246887823170395,0.5142991847140911,0.0,True,False,True
+2024,8.6 Criminal system is free of improper government influence,0.008389291843316882,0.009977807314081044,-0.0015885154707641624,0.5432435045172699,0.0,True,False,True
+2012-2013,8.7. Due process of the law and rights of the accused,,,,,,True,False,True
+2014,8.7. Due process of the law and rights of the accused,-0.014501584843721715,-0.05067428001166341,0.03617269516794169,0.7775006917683651,0.0,True,True,True
+2021,8.7. Due process of the law and rights of the accused,-0.0030438790101554036,0.011145463793954091,-0.014189342804109495,0.7854813255146785,0.0,False,True,True
+2025,8.7. Due process of the law and rights of the accused,0.0038106846783468873,0.004438955301942993,-0.0006282706235961055,0.5380786691963029,0.0,True,False,True
+2012-2013,Factor 1: Constraints on Government Powers,,,,,,True,False,True
+2017-2018,Factor 1: Constraints on Government Powers,-0.0145590000000001,-0.015512833333333309,0.0009538333333332094,0.5158592481336335,0.0,True,False,True
+2020,Factor 1: Constraints on Government Powers,-0.0015055654742969216,-0.008843618013685939,0.007338052539389017,0.8545232601156278,0.0,True,True,True
+2012-2013,Factor 2: Absence of Corruption,,,,,,True,False,True
+2020,Factor 2: Absence of Corruption,-0.006793486537936211,-0.007814795983151268,0.0010213094452150573,0.5349565201706897,0.0,True,False,True
+2022,Factor 2: Absence of Corruption,0.0002606489790754618,-0.005285281012641807,0.005545929991717269,0.9530017545362571,0.0,False,True,True
+2012-2013,Factor 3: Open Government,,,,,,True,False,True
+2024,Factor 3: Open Government,-0.0012363750821976494,-0.008046223785114548,0.006809848702916899,0.866807227170892,0.0,True,True,True
+2025,Factor 3: Open Government,-0.0019268220406104541,-0.00619829567695529,0.004271473636344836,0.7628561077404644,0.0,True,True,True
+2012-2013,Factor 4: Fundamental Rights,,,,,,True,False,True
+2014,Factor 4: Fundamental Rights,-0.01581428526418871,-0.024479205254600345,0.008664919990411635,0.6075225784468975,0.0,True,False,True
+2015,Factor 4: Fundamental Rights,0.002659891386848079,-0.013289781702121362,0.01594967308896944,0.8332322316569848,0.0,False,True,True
+2024,Factor 4: Fundamental Rights,-0.003911310008041513,-0.008633730586494304,0.004722420578452791,0.6882186248368822,0.0,True,False,True
+2025,Factor 4: Fundamental Rights,-0.006928771871638872,-0.014709168579709164,0.007780396708070292,0.6797859811464999,0.0,True,False,True
+2012-2013,Factor 5: Order and Security,,,,,,True,False,True
+2019,Factor 5: Order and Security,-0.002495045158702025,-0.0030377620951718143,0.0005427169364697892,0.5490453499974901,0.0,True,False,True
+2020,Factor 5: Order and Security,0.0016738509922996636,-0.007294158125397687,0.008968009117697351,0.8133531121197782,0.0,False,True,True
+2021,Factor 5: Order and Security,0.005871856395344266,0.013030483208171573,-0.007158626812827307,0.6893582213361514,0.0,True,False,True
+2023,Factor 5: Order and Security,0.00036568630792011003,-0.0019003690156257358,0.002266055323545846,0.8386242806517642,0.0,False,True,True
+2012-2013,Factor 6: Regulatory Enforcement,,,,,,True,False,True
+2014,Factor 6: Regulatory Enforcement,-0.006820138143315113,-0.01897074271406385,0.012150604570748735,0.7355600926920718,0.0,True,False,True
+2019,Factor 6: Regulatory Enforcement,2.2983910961227316e-05,-0.006209403432206995,0.006232387343168222,0.9963121818822089,0.0,False,True,True
+2021,Factor 6: Regulatory Enforcement,-0.001993022564693858,-0.0070248056837205475,0.005031783119026689,0.7789908490390367,0.0,True,True,True
+2025,Factor 6: Regulatory Enforcement,5.781773674917723e-05,-0.0032315667296851647,0.003289384466434342,0.9824229312994078,0.0,False,True,True
+2026,Factor 6: Regulatory Enforcement,0.0017151051330795974,0.005582752284266912,-0.0038676471511873145,0.7649851134385128,0.0,True,True,True
+2012-2013,Factor 7: Civil Justice,,,,,,True,False,True
+2026,Factor 7: Civil Justice,-0.0026796576807087136,-0.00950006659609759,0.006820408915388876,0.7799902838677923,0.0,True,True,True
+2012-2013,Factor 8: Criminal Justice,,,,,,True,False,True
+2014,Factor 8: Criminal Justice,0.004426379763158073,-0.05853904254059383,0.0629654223037519,0.9297014202206928,0.0,False,True,True
+2012-2013,WJP Rule of Law Index: Overall Score,,,,,,True,False,True
+2016,WJP Rule of Law Index: Overall Score,0.0008366655471873097,0.018935352293454555,-0.018098686746267245,0.9576843621156601,0.0,True,True,True
+2017-2018,WJP Rule of Law Index: Overall Score,0.00311385823785848,-0.010578752981616701,0.013692611219475181,0.7725884283174856,0.0,False,True,True
+2019,WJP Rule of Law Index: Overall Score,-0.006717513697088062,-0.011825386907491131,0.005107873210403069,0.6377312352400162,0.0,True,False,True

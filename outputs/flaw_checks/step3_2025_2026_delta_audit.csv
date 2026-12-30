@@ -1,0 +1,54 @@
+metric,delta_25_26,abs_delta,regime
+1.1 Government powers are effectively limited by the legislature,-0.01864104975966252,0.01864104975966252,material_move
+1.2 Government powers are effectively limited by the judiciary,-0.01357305389216612,0.01357305389216612,material_move
+1.3 Government powers are effectively limited by independent auditing and review,-0.010116254897671095,0.010116254897671095,material_move
+1.4 Government officials are sanctioned for misconduct,-0.02180042899310175,0.02180042899310175,material_move
+1.5 Government powers are subject to non-governmental checks,-5.92454062919856e-07,5.92454062919856e-07,near_zero_micro_delta
+1.6 Transition of power is subject to the law,-0.015887156037352468,0.015887156037352468,material_move
+2.1 Government officials in the executive branch do not use public office for private gain,0.01718146787958652,0.01718146787958652,material_move
+2.2 Government officials in the judicial branch do not use public office for private gain,-0.0016400770897080363,0.0016400770897080363,material_move
+2.3 Government officials in the police and the military do not use public office for private gain,-0.0036304635022009757,0.0036304635022009757,material_move
+2.4 Government officials in the legislative branch do not use public office for private gain,0.006784263475396679,0.006784263475396679,material_move
+3.1. Publicized laws and government data,0.006578993244619857,0.006578993244619857,material_move
+3.2 Right to information,-0.008591707960252215,0.008591707960252215,material_move
+3.3 Civic participation,-0.007873936726692565,0.007873936726692565,material_move
+3.4 Complaint mechanisms,-0.015689449634146424,0.015689449634146424,material_move
+4.1 Equal treatment and absence of discrimination,-0.019140142917507597,0.019140142917507597,material_move
+4.2 The right to life and security of the person is effectively guaranteed,0.003355933662350874,0.003355933662350874,material_move
+4.3 Due process of the law and rights of the accused,-0.005046134313965556,0.005046134313965556,material_move
+4.4 Freedom of opinion and expression is effectively guaranteed,-5.92454062919856e-07,5.92454062919856e-07,near_zero_micro_delta
+4.5 Freedom of belief and religion is effectively guaranteed,-0.016363611987178228,0.016363611987178228,material_move
+4.6 Freedom from arbitrary interference with privacy is effectively guaranteed,0.014477655966030012,0.014477655966030012,material_move
+4.7 Freedom of assembly and association is effectively guaranteed,-0.011394262614178197,0.011394262614178197,material_move
+4.8 Fundamental labor rights are effectively guaranteed,-0.017803525574155654,0.017803525574155654,material_move
+5.1 Crime is effectively controlled,0.0035402176319295764,0.0035402176319295764,material_move
+5.2 Civil conflict is effectively limited,-0.08750000000000002,0.08750000000000002,material_move
+5.3 People do not resort to violence to redress personal grievances,-0.004093559495229271,0.004093559495229271,material_move
+6.1 Government regulations are effectively enforced,0.003349936530126163,0.003349936530126163,material_move
+6.2 Government regulations are applied and enforced without improper influence,0.006112164867779879,0.006112164867779879,material_move
+6.3 Administrative proceedings are conducted without unreasonable delay,0.012762142071588989,0.012762142071588989,material_move
+6.4 Due process is respected in administrative proceedings,0.0049957992892363245,0.0049957992892363245,material_move
+6.5 The government does not expropriate without lawful process and adequate compensation,-0.01864451709333359,0.01864451709333359,material_move
+7.1 People can access and afford civil justice,0.01650042256552392,0.01650042256552392,material_move
+7.2 Civil justice is free of discrimination,-0.017065480773349795,0.017065480773349795,material_move
+7.3 Civil justice is free of corruption,-0.004413409563993109,0.004413409563993109,material_move
+7.4 Civil justice is free of improper government influence,-0.006834347025078902,0.006834347025078902,material_move
+7.5 Civil justice is not subject to unreasonable delay,0.010101170491301353,0.010101170491301353,material_move
+7.6. Civil justice is effectively enforced,6.814994891740644e-05,6.814994891740644e-05,near_zero_micro_delta
+"7.7 Alternative dispute resolution mechanisms are accessible, impartial, and effective",-0.01711410940828173,0.01711410940828173,material_move
+8.1 Criminal investigation system is effective,-0.005211668998455821,0.005211668998455821,material_move
+8.2 Criminal adjudication system is timely and effective,0.009559408309548045,0.009559408309548045,material_move
+8.3 Correctional system is effective in reducing criminal behavior,0.018445412893853208,0.018445412893853208,material_move
+8.4 Criminal system is impartial,-0.019317099822144745,0.019317099822144745,material_move
+8.5 Criminal system is free of corruption,-0.0021529197659690413,0.0021529197659690413,material_move
+8.6 Criminal system is free of improper government influence,0.021552279183939815,0.021552279183939815,material_move
+8.7. Due process of the law and rights of the accused,-0.005046134313965556,0.005046134313965556,material_move
+Factor 1: Constraints on Government Powers,-0.013336422672336257,0.013336422672336257,material_move
+Factor 2: Absence of Corruption,0.0046737976907685885,0.0046737976907685885,material_move
+Factor 3: Open Government,-0.006394025269117809,0.006394025269117809,material_move
+Factor 4: Fundamental Rights,-0.006489335029083387,0.006489335029083387,material_move
+Factor 5: Order and Security,-0.02935111395443324,0.02935111395443324,material_move
+Factor 6: Regulatory Enforcement,0.0017151051330795974,0.0017151051330795974,material_move
+Factor 7: Civil Justice,-0.0026796576807087136,0.0026796576807087136,material_move
+Factor 8: Criminal Justice,0.0025470396409722484,0.0025470396409722484,material_move
+WJP Rule of Law Index: Overall Score,-0.006164326517607344,0.006164326517607344,material_move
