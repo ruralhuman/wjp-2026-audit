@@ -13,6 +13,34 @@ def resolve_col(df: pd.DataFrame, name: str):
     return cands[0] if cands else None
 
 
+
+def perm_spearman_pvalue(x: np.ndarray, y: np.ndarray, n_perm: int = 5000, seed: int = 42) -> float:
+    mask = np.isfinite(x) & np.isfinite(y)
+    x, y = x[mask], y[mask]
+    n = len(x)
+    if n < 4:
+        return np.nan
+    obs = float(stats.spearmanr(x, y).statistic)
+    if not np.isfinite(obs):
+        return np.nan
+    rng = np.random.default_rng(seed)
+    import math
+    if math.factorial(n) <= n_perm:
+        from itertools import permutations
+        perms = [stats.spearmanr(x, np.array(p)).statistic for p in permutations(y)]
+        vals = np.array([v for v in perms if np.isfinite(v)], dtype=float)
+        return float(np.mean(np.abs(vals) >= abs(obs) - 1e-12))
+    y_perms = np.column_stack([rng.permutation(y) for _ in range(n_perm)])
+    x_ranks = stats.rankdata(x)[:, None]
+    y_ranks = np.apply_along_axis(stats.rankdata, 0, y_perms)
+    xr = x_ranks - x_ranks.mean(axis=0, keepdims=True)
+    yr = y_ranks - y_ranks.mean(axis=0, keepdims=True)
+    denom = np.sqrt((xr ** 2).sum(axis=0) * (yr ** 2).sum(axis=0))
+    rhos = np.where(denom > 0, (xr * yr).sum(axis=0) / denom, np.nan)
+    rhos = rhos[np.isfinite(rhos)]
+    return float(np.mean(np.abs(rhos) >= abs(obs) - 1e-12)) if len(rhos) else np.nan
+
+
 def bh_fdr(pvals):
     p = np.asarray(pvals, dtype=float)
     n = len(p)
@@ -143,10 +171,16 @@ def main():
         rb, phi_b = ar1_residuals(b)
         m = min(len(ra), len(rb))
         rho_ar1, p_ar1 = stats.spearmanr(ra[:m], rb[:m]) if m >= 4 else (np.nan, np.nan)
+        p_perm_lvl = perm_spearman_pvalue(a.to_numpy(dtype=float), b.to_numpy(dtype=float))
+        da = np.diff(a.to_numpy(dtype=float))
+        db = np.diff(b.to_numpy(dtype=float))
+        p_perm_d1 = perm_spearman_pvalue(da, db)
         lag_rows.append({
             "pair": r["pair"],
             "p_level": r["p_level"],
+            "p_perm_level": p_perm_lvl,
             "p_first_diff": r["p_first_diff"],
+            "p_perm_first_diff": p_perm_d1,
             "rho_lag1_b": rho_lag1,
             "p_lag1_b": p_lag1,
             "rho_lead1_b": rho_lead1,
@@ -159,6 +193,7 @@ def main():
     lag_df = pd.DataFrame(lag_rows)
     lag_df["q_level_bh"] = bh_fdr(lag_df["p_level"].fillna(1.0))
     lag_df["q_first_diff_bh"] = bh_fdr(lag_df["p_first_diff"].fillna(1.0))
+    lag_df["q_perm_first_diff_bh"] = bh_fdr(lag_df["p_perm_first_diff"].fillna(1.0))
     lag_df.to_csv(flaw_dir / "step2_triangulation_fdr_lags_ar1.csv", index=False)
 
     # 3. 2012-2013 remapping, boundary scores, duplicates & 2025->2026 deltas
