@@ -129,6 +129,8 @@ def plot_triangulation(
             label=sub["metric"].iloc[0],
         )
     ax.set_ylabel("WJP Score (0–1)")
+    ax.set_xlabel("Year")
+    ax.tick_params(axis="x", labelbottom=True)
     ax.set_ylim(0.32, 0.70)
     ax.grid(True, linestyle="--", alpha=0.4)
     ax.legend(loc="upper left", bbox_to_anchor=(1.01, 1.0), borderaxespad=0.0, fontsize=8.5, frameon=True)
@@ -155,6 +157,8 @@ def plot_triangulation(
                 dy = 9 if col != "CC" else -15
                 ax.annotate(f"{r[col]:+.3f}", (r["year"], r[col]), textcoords="offset points", xytext=(0, dy), ha="center", fontsize=8)
     ax.set_ylabel("WGI Estimate (-2.5 to +2.5)")
+    ax.set_xlabel("Year")
+    ax.tick_params(axis="x", labelbottom=True)
     ax.set_ylim(-0.62, 0.48)
     ax.grid(True, linestyle="--", alpha=0.4)
     ax.legend(loc="upper left", bbox_to_anchor=(1.01, 1.0), borderaxespad=0.0, fontsize=8.5, frameon=True)
@@ -189,7 +193,7 @@ def plot_triangulation(
     vdem_note = " (Sparse Anchors)" if using_fallback_vdem else " (Full Panel)"
     ax.set_title(f"C. V-Dem v16 — v2x_rule, v2xcl_rol, v2juhcind{vdem_note}", fontsize=11, fontweight="bold", loc="left")
 
-    fig.subplots_adjust(right=0.76, hspace=0.26)
+    fig.subplots_adjust(right=0.76, hspace=0.42)
     out_png.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(out_png, dpi=220, bbox_inches="tight", pad_inches=0.18)
     plt.close()
