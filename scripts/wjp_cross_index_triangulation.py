@@ -131,8 +131,8 @@ def plot_triangulation(
     ax.set_ylabel("WJP Score (0–1)")
     ax.set_ylim(0.32, 0.70)
     ax.grid(True, linestyle="--", alpha=0.4)
-    ax.legend(loc="upper right", fontsize=8.5, frameon=True)
-    ax.set_title("A. WJP Rule of Law Index — India Factors 1, 2, 4, 7, 8 (2013–2025 axis; 2014–2025 WJP)", fontsize=11, fontweight="bold", loc="left")
+    ax.legend(loc="upper left", bbox_to_anchor=(1.01, 1.0), borderaxespad=0.0, fontsize=8.5, frameon=True)
+    ax.set_title("A. WJP Rule of Law Index — India Factors 1, 2, 4, 7, 8 (2013–2025 axis; 2014–2025 WJP)", fontsize=11, fontweight="bold", loc="left", pad=8)
 
     # Panel B: WGI (RL, CC, VA)
     ax = axes[1]
@@ -157,7 +157,7 @@ def plot_triangulation(
     ax.set_ylabel("WGI Estimate (-2.5 to +2.5)")
     ax.set_ylim(-0.62, 0.48)
     ax.grid(True, linestyle="--", alpha=0.4)
-    ax.legend(loc="lower left", fontsize=8.5, frameon=True)
+    ax.legend(loc="upper left", bbox_to_anchor=(1.01, 1.0), borderaxespad=0.0, fontsize=8.5, frameon=True)
     wgi_note = " (Sparse Anchors)" if using_fallback_wgi else " (Full Panel)"
     ax.set_title(f"B. World Bank WGI — RL, CC, VA{wgi_note}", fontsize=11, fontweight="bold", loc="left")
 
@@ -185,13 +185,13 @@ def plot_triangulation(
     ax.set_xticks(range(2013, 2026))
     ax.set_xlabel("Year (WJP 2017–2018 plotted at 2017.5; full local WGI 2026 & V-Dem v16 series)")
     ax.grid(True, linestyle="--", alpha=0.4)
-    ax.legend(loc="upper right", fontsize=8.5, frameon=True)
+    ax.legend(loc="upper left", bbox_to_anchor=(1.01, 1.0), borderaxespad=0.0, fontsize=8.5, frameon=True)
     vdem_note = " (Sparse Anchors)" if using_fallback_vdem else " (Full Panel)"
     ax.set_title(f"C. V-Dem v16 — v2x_rule, v2xcl_rol, v2juhcind{vdem_note}", fontsize=11, fontweight="bold", loc="left")
 
-    plt.tight_layout()
+    fig.subplots_adjust(right=0.76, hspace=0.26)
     out_png.parent.mkdir(parents=True, exist_ok=True)
-    plt.savefig(out_png, dpi=220)
+    plt.savefig(out_png, dpi=220, bbox_inches="tight", pad_inches=0.18)
     plt.close()
 
 
