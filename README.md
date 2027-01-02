@@ -42,3 +42,13 @@ python3 scripts/wjp_cross_index_triangulation.py \
 * **Vintage revisions & coverage expansion:** Factor in the 2023 WGI `RL` revision (`-0.2550` in `WGI_2026 - WGI_2024`), `VA` revision (`-0.1892`), and WJP's country-coverage expansion from `97` to `143` jurisdictions alongside the `2017-2018` bin.
 * **WGI vintage sign flips:** Re-running 2014–2025 checks on `WGI_2024` vs. `WGI_2026` leaves level signs intact (`Factor 2` vs. `CC` remains the most consistent AR(1)-residual co-mover), but flips 1st-difference/AR(1) signs on `Factor 1`, `Factor 7`, and `v2x_rule` and produces 6 zero-crossings (`2018 RL` through `2023 VA`).
 * **Cohort & band-overlap parity:** Pair DiD flips with `SC_LB`–`SC_UB` band-overlap checks so high-ceiling jitter (as in Germany's `GOV_WGI_RL.EST`) is not conflated with structural regime breaks.
+
+## Companion Repositories & License
+
+Part of the four-repository open-science governance measurement audit program (*mutursprache*, ISSN 3056-6541; see [`CITATION_TRAIL.md`](./CITATION_TRAIL.md)):
+
+* **V-Dem Audit Trilogy (`v1.4.0`):** [`ruralhuman/vdem-v16-audit-india`](https://github.com/ruralhuman/vdem-v16-audit-india)
+* **WGI 2026 Sovereign Audit (`v2.1.1`):** [`ruralhuman/wgi-sovereign-audit`](https://github.com/ruralhuman/wgi-sovereign-audit)
+* **Grier & Grier (2026) Re-Audit (`v1.2.1`):** [`ruralhuman/grier-2026-india-audit`](https://github.com/ruralhuman/grier-2026-india-audit)
+
+Verify repository integrity with `shasum -a 256 -c SHA256SUMS.txt` (and `(cd outputs && shasum -a 256 -c SHA256SUMS.txt)`). Licensed under **CC BY-SA 4.0** (see [`LICENSE`](./LICENSE) and [`CITATION.cff`](./CITATION.cff)).

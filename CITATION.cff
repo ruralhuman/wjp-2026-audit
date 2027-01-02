@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this WJP 2026 audit repository, scripts, tables, or figures, please cite it as below."
+type: software
+title: "WJP Rule of Law Index (2026) — India Historical & Cross-Index Audit"
+version: "1.0.1"
+date-released: "2027-01-02"
+license: "CC-BY-SA-4.0"
+repository-code: "https://github.com/ruralhuman/wjp-2026-audit"
+url: "https://mutursprache.de"
+keywords:
+  - "world-justice-project"
+  - "rule-of-law"
+  - "wgi"
+  - "v-dem"
+  - "india"
+  - "governance-indicators"
+  - "econometrics"
+  - "open-science"
+abstract: "Reproducible forensic audit of India's rule-of-law grading in the World Justice Project (WJP) 2026 historical release, reconciled across all 13 annual Scores sheets and triangulated against World Bank WGI (2024 and 2026 vintages) and V-Dem v16 over the 2014–2025 overlap window."
+authors:
+  - family-names: "Kumar"
+    given-names: "Ajay"
+    address: "Münster"
+    country: "DE"
+identifiers:
+  - type: other
+    value: "ISSN 3056-6541"
+    description: "mutursprache publication ISSN"
